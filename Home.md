@@ -149,4 +149,3 @@ Vuoi contribuire al progetto? Consulta:
 
 *Ultima modifica: 31 Luglio 2025*
 *Versione: v2.0.0*
-
